@@ -13,3 +13,4 @@ print("Python executable:", sys.executable)
 print("Torch location:", torch.__file__)
 print("CUDA available:", torch.cuda.is_available())
 
+print("This is a new code_1")
